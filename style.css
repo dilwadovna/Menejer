@@ -1,0 +1,255 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f08484;
+
+    margin: 0;
+}
+
+.students-container {
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+
+#students {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.name-row {
+    display: flex;
+}
+#fname {
+    position: absolute;
+    width: 12.8%;
+    left: 2%;
+    padding: 10px;
+
+
+}
+
+#kurs {
+    padding: 10px;
+    position: absolute;
+    width: 14%;
+    left: 35%;
+}
+
+#tugilgan {
+    position: absolute;
+    width: 14%;
+    left: 18%;
+    padding: 10px;
+
+}
+
+#kun {
+    position: absolute;
+    width: 14%;
+    left: 50.8%;
+    padding: 10px;
+}
+
+#vaqt {
+    position: absolute;
+    width: 14%;
+    left: 66.6%;
+
+    padding: 10px;
+}
+
+#telefon {
+    position: absolute;
+    width: 14%;
+    left: 18%;
+    top: 140px;
+    padding: 10px;
+}
+
+#jins {
+    position: absolute;
+    width: 14%;
+    left: 2%;
+    top: 140px;
+    padding: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border-width: 2.5px;
+    border-color: #000000;
+    border-width: 2.5px;
+
+}
+
+select:focus {
+    outline: none;
+    border-color: #ff0000;
+    transition: 900ms;
+  
+
+
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff0000;
+    transition: 500ms;
+   
+}
+
+
+select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border-color: #000000;
+    border-width: 2.5px;
+}
+
+.button1 {
+    padding: 12px 60px;
+    background: #ce3b3b;
+    color: rgb(233, 221, 221);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10%;
+    margin-top: 12%;
+}
+
+button {
+    padding: 10px 40px;
+    background: #ff0000;
+    color: rgb(250, 241, 241);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background: #f70909;
+    transition: 500ms;
+}
+
+.delete-btn:hover {
+    background: rgb(178, 0, 0);
+    transition: 400ms;
+}
+
+.card {
+    background: rgb(245, 244, 244);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.delete-btn {
+    margin-top: 10px;
+    background: rgb(221, 89, 89);
+    width: 100%;
+}
+
+
+
+.Cod {
+    float: left;
+    color: rgb(238, 156, 156);
+    padding-top: 10px;
+    font-size: 25px;
+
+
+}
+
+
+
+nav {
+    display: block;
+    position: absolute;
+    top: 0;
+    background: #f37979;
+    width: 100%;
+
+
+}
+
+li:hover ul li {
+    color: rgb(204, 23, 165);
+    border-radius: 4px;
+    transition: 500ms;
+}
+
+a:hover {
+    border-radius: 4px;
+    transition: 500ms;
+    color: orange;
+    font-size: 15.1px;
+}
+
+ul li ul li {
+
+    padding: 0px 15px 0px 15px;
+
+    margin-left: 2px;
+    margin-right: 2px;
+
+    float: none;
+}
+
+ul {
+
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #000000;
+    padding-right: px;
+    font-family: Verdana, sans-serif;
+    font-size: 14px;
+    box-shadow: #7a7d81 0px 1px 5px, #7a7d81 0px 1px 5px, #7a7d81 0px 1px 5px, #001939 0px 1px 5px;
+
+
+
+}
+
+li:hover {
+
+    border-radius: 4px;
+    transition: 500ms;
+    color: orange;
+
+}
+
+li {
+    float: right;
+}
+
+li a {
+    display: block;
+    color: rgb(224, 135, 135);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+a:link {
+    color: rgb(228, 146, 146);
+    text-decoration: none;
+}
+
+li>ul {
+    display: none;
+}
+
+li:hover ul {
+    display: inline-block;
+    position: absolute;
+
+    background-color: rgb(63, 56, 56);
+
+}
